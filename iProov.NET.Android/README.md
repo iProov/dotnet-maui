@@ -24,7 +24,7 @@ As an alternative solution, integrators can use the iProov.NET.MAUI package inst
 
 ## Upgrading from 11.x
 
-This version uses the iProov Android SDK 12.0.0. For the SDK's own changes, see the native [Android upgrade guide](https://github.com/iProov/android/wiki/Upgrade-Guide). To upgrade an app from `iProov.NET.Android` 11.x:
+This version uses the iProov Android SDK 12.1.1. For the SDK's own changes, see the native [Android upgrade guide](https://github.com/iProov/android/wiki/Upgrade-Guide). To upgrade an app from `iProov.NET.Android` 11.x:
 
 - Your app must target .NET 10 (net10.0-android) and build with Microsoft.Android.Sdk 36.1.53 or later.
 - This package no longer exposes parts of the Android SDK that are not in its documented API. Remove any use of:

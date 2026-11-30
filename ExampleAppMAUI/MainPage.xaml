@@ -65,12 +65,12 @@
                         <Button
                             x:Name="EnrolButton"
                             FlexLayout.Grow="1"
-                            Text="Enrol" 
+                            FlexLayout.Basis="0"
+                            Text="Enrol"
                             Clicked="OnEnrolButtonClicked"
                             HorizontalOptions="Fill"
                             BackgroundColor="RoyalBlue"
                             TextColor="White"
-                            WidthRequest="{Binding Path=Width, Source={x:Reference VerifyButton}}"
                          />
                         <BoxView
                             WidthRequest="8"
@@ -78,6 +78,7 @@
                         <Button
                             x:Name="VerifyButton"
                             FlexLayout.Grow="1"
+                            FlexLayout.Basis="0"
                             Text="Verify" 
                             Clicked="OnVerifyButtonClicked"
                             HorizontalOptions="Fill"
@@ -107,12 +108,12 @@
                         <Button
                             x:Name="GPAButton"
                             FlexLayout.Grow="1"
-                            Text="GPA" 
+                            FlexLayout.Basis="0"
+                            Text="GPA"
                             Clicked="OnGPAButtonClicked"
                             HorizontalOptions="Fill"
                             BackgroundColor="RoyalBlue"
                             TextColor="White"
-                            WidthRequest="{Binding Path=Width, Source={x:Reference VerifyButton}}"
                          />
                         <BoxView
                             WidthRequest="8"
@@ -120,6 +121,7 @@
                         <Button
                             x:Name="LAButton"
                             FlexLayout.Grow="1"
+                            FlexLayout.Basis="0"
                             Text="LA" 
                             Clicked="OnLAButtonClicked"
                             HorizontalOptions="Fill"

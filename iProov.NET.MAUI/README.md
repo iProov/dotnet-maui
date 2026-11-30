@@ -25,7 +25,7 @@
 
 ## Upgrading from 3.x
 
-This version uses the iProov iOS SDK 14.0.0 and Android SDK 12.0.0. To upgrade an app from `iProov.NET.MAUI` 3.x to 4.x:
+This version uses the iProov iOS SDK 14.1.0 and Android SDK 12.1.1. To upgrade an app from `iProov.NET.MAUI` 3.x to 4.x:
 
 - Your app must target .NET 10 (net10.0-android and net10.0-ios). This version does not support .NET 9.
 - Implement `OnSuccess()` without a parameter. The SDKs no longer return a frame of the user, so `IProovFailureResult.frame` is also removed.
@@ -62,7 +62,7 @@ The **iProov.NET.MAUI** library is available on [nuget.org](https://www.nuget.or
 
 ```xml
 <ItemGroup>
-  <PackageReference Include="iProov.NET.MAUI" Version="4.0.0" />
+  <PackageReference Include="iProov.NET.MAUI" Version="4.1.0" />
 </ItemGroup>
 ```
 
@@ -360,7 +360,7 @@ The available failure reasons are as follows:
 | `DeviceIssue`         | Try a different device.                                                   |
 | `Rejected`            | Transaction could not be completed.                                       |
 | `BackgroundIssue`     | Move to a different location with a neutral background.                   |
-| `MotionIssue`         | Try a different device.                                                   |
+| `MotionIssue`         | Align your face in the oval and then try to keep still.                   |
 | `DeviceRestart`       | Please restart your device and try again.                                 |
 | `FramesBlurry`        | Align your face in the oval and then try to keep still. Please try again. |
 | `UserNotFound`        | Transaction could not be completed.                                       |
